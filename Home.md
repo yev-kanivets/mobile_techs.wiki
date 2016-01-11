@@ -4,7 +4,7 @@ Application consists of two screens:
  * List of short weather forecasts for nearest days.
  * Detail weather forecast for selected day.
 
-**[Open Weather Map API](http://openweathermap.org/api)** will be used to fetch data.
+**[Open Weather Map API](http://openweathermap.org/api)** will be used to fetch data. APPID=b70089e1af8a0ebd6de44e16ff0da259
 
 Tools and libraries:
  * [ButterKnife](http://jakewharton.github.io/butterknife/) for view injection.
